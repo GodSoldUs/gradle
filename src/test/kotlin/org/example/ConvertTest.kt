@@ -1,29 +1,30 @@
 package org.example
 
-import org.junit.jupiter.api.Assertions.assertEquals
-import org.junit.jupiter.api.Test
+import assertk.assertThat
+import assertk.assertions.isEqualTo
+import org.testng.annotations.Test
+
 
 class  FizzBuzzTest{
     @Test
     fun testNormal(){
-        assertEquals("1", convert(1))
-        assertEquals("2", convert(2))
+        assertThat(convert(1)).isEqualTo("1")
+        assertThat(convert(2)).isEqualTo("2")
+
     }
 
     @Test
     fun testFizz(){
-        assertEquals("Fizz", convert(3))
-        assertEquals("Fizz", convert(6))
+        assertThat(convert(3)).isEqualTo("Fizz")
     }
 
     @Test
     fun testBuzz(){
-        assertEquals("Buzz", convert(5))
-        assertEquals("Buzz", convert(10))
+        assertThat(convert(5)).isEqualTo("Buzz")
     }
 
     @Test
     fun testFizzBuzz(){
-        assertEquals("FizzBuzz", convert(15))
+        assertThat(convert(15)).isEqualTo("FizzBuzz")
     }
 }

@@ -11,6 +11,8 @@ repositories {
 
 dependencies {
     testImplementation(kotlin("test"))
+    testImplementation("org.testng:testng:7.9.0")
+    testImplementation("com.willowtreeapps.assertk:assertk:0.28.1")
 }
 
 kotlin {
@@ -18,7 +20,7 @@ kotlin {
 }
 
 tasks.test {
-    useJUnitPlatform()
+    useTestNG()
 }
 
 tasks.jar {
